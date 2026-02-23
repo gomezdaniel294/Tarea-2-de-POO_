@@ -1,4 +1,4 @@
-#include <Iostream>
+#include <iostream>
 
 using namespace std;
 
@@ -30,6 +30,7 @@ class Persona {
 	void leer ();
 	void actualizar () ;
 	void borrar ();
+	//retomar video en minuto 7
 	
 	
 } ;
